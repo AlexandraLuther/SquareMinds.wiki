@@ -73,8 +73,8 @@ _finishing a playable build_
 * to punish players who don't tap on the correct color 
 * ~ punish players who tap on the wrong color ~
 * ~ make distance from start change ~
-*** find a way to make the correct taped button to disappear
-* implement score system
+* ~ find a way to make the correct taped button to disappear ~
+* ~ implement score system ~
 * implement main menu 
 * implement play button 
 * implement high score
