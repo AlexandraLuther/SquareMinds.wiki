@@ -70,7 +70,8 @@ _planing your game_
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 * implement lives mechanics
-* to punish players who don't tap on the correct color or on the wrong color
+* to punish players who don't tap on the correct color 
+* ~ punish players who tap on the wrong color ~
 * ~ make distance from start change ~
 * implement score system
 * implement main menu 
