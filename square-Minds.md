@@ -62,8 +62,8 @@ the user is presented with three colors that they must remember, 5 colors of blo
 _planing your game_
 * [goals for the week]
 * Game already started Week 4 but delayed in development as switching from intro->games
-~ implement infant scroller 
-~ add color scheme 
+* ~ implement infant scroller ~
+* ~ add color scheme ~
 
 
 #### Week 6
@@ -71,7 +71,7 @@ _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 * implement lives mechanics
 * to punish players who don't tap on the correct color or on the wrong color
-~ make distance from start change
+* ~ make distance from start change ~
 * implement score system
 * implement main menu 
 * implement play button 
