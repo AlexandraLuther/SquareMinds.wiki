@@ -69,14 +69,16 @@ _planing your game_
 #### Week 6
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
-* implement lives mechanics
-* to punish players who don't tap on the correct color 
+* ~ implement lives mechanics ~
+* ~ to punish players who don't tap on the correct color ~
 * ~ punish players who tap on the wrong color ~
 * ~ make distance from start change ~
 * ~ find a way to make the correct taped button to disappear ~
 * ~ implement score system ~
-* implement main menu 
+* implement pause menu 
 * implement play button 
+* have a visual reward or punishment in game
+* have an auditory reward and punishment in the game
 * implement high score
 
 #### Week 7
