@@ -75,8 +75,9 @@ _finishing a playable build_
 * ~ make distance from start change ~
 * ~ find a way to make the correct taped button to disappear ~
 * ~ implement score system ~
-* implement pause menu 
-* implement play button 
+* implement end game menu 
+* implement play button
+* restart button or pause menu 
 * have a visual reward or punishment in game
 * have an auditory reward and punishment in the game
 * implement high score
