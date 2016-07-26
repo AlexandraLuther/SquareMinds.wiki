@@ -77,7 +77,7 @@ _finishing a playable build_
 * ~ implement score system ~
 * implement end game menu 
 * implement play button
-* restart button or pause menu 
+* ~restart button ~ or pause menu 
 * increase speed of game as the score increases
 * have a visual reward or punishment in game
 * have an auditory reward and punishment in the game
