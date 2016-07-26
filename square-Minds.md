@@ -76,7 +76,7 @@ _finishing a playable build_
 * ~ find a way to make the correct taped button to disappear ~
 * ~ implement score system ~
 * implement end game menu 
-* implement play button
+* ~implement play button and menu ~
 * ~restart button ~ or pause menu 
 * ~increase speed of game as the score increases ~
 * have a visual reward or punishment in game
