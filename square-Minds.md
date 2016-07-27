@@ -75,13 +75,14 @@ _finishing a playable build_
 * ~ make distance from start change ~
 * ~ find a way to make the correct taped button to disappear ~
 * ~ implement score system ~
-* implement end game menu 
-* ~implement play button and menu ~
-* ~restart button ~ or pause menu 
-* ~increase speed of game as the score increases ~
+* ~ implement end game menu ~
+* ~ implement play button and menu ~
+* ~ restart button ~ or pause menu 
+* ~ increase speed of game as the score increases ~
 * have a visual reward or punishment in game
 * have an auditory reward and punishment in the game
 * implement high score
+* add a shape version where there are 2 colors and two shapes you must chose from
 
 #### Week 7
 * [goals for the week]
