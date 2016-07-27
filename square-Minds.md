@@ -79,7 +79,7 @@ _finishing a playable build_
 * ~ implement play button and menu ~
 * ~ restart button ~ or pause menu 
 * ~ increase speed of game as the score increases ~
-* have a visual reward or punishment in game
+* ~ have a visual reward and punishment in game ~
 * have an auditory reward and punishment in the game
 * implement high score
 * add a shape version where there are 2 colors and two shapes you must chose from
