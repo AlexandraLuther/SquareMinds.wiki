@@ -80,7 +80,8 @@ _finishing a playable build_
 * ~ restart button ~ or pause menu 
 * ~ increase speed of game as the score increases ~
 * ~ have a visual reward and punishment in game ~
-* have an auditory reward and punishment in the game
+* ~ have an auditory reward and punishment in the game ~
+* make it possible to turn sound off
 * implement high score
 * add a shape version where there are 2 colors and two shapes you must chose from
 
