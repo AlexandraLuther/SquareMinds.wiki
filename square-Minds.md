@@ -83,7 +83,7 @@ _finishing a playable build_
 * ~ have an auditory reward and punishment in the game ~
 * ~ add an instructional ? that gives instructions on how to play the game ~
 * make it possible to turn sound off
-* implement high score
+* ~ implement high score ~
 * add a shape version where there are 2 colors and two shapes you must chose from
 
 #### Week 7
