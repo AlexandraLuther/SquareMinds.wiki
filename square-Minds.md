@@ -85,6 +85,13 @@ _finishing a playable build_
 * make it possible to turn sound off
 * ~ implement high score ~
 * add a shape version where there are 2 colors and two shapes you must chose from
+* make an easer level
+* make a harder level
+* make the ? bigger
+* add a pause menu that takes you back to the main screen
+* the tap doesn't alwase work 
+* add a bomb square
+
 
 #### Week 7
 * [goals for the week]
