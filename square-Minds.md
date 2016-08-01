@@ -77,24 +77,25 @@ _finishing a playable build_
 * ~ implement score system ~
 * ~ implement end game menu ~
 * ~ implement play button and menu ~
-* ~ restart button ~ or pause menu 
+* ~ restart button ~ 
 * ~ increase speed of game as the score increases ~
 * ~ have a visual reward and punishment in game ~
 * ~ have an auditory reward and punishment in the game ~
 * ~ add an instructional ? that gives instructions on how to play the game ~
-* make it possible to turn sound off
 * ~ implement high score ~
-* add a shape version where there are 2 colors and two shapes you must chose from
-* make an easer level
-* make a harder level
-* make the ? bigger
-* add a pause menu that takes you back to the main screen
-* the tap doesn't alwase work 
-* add a bomb square
+* ~ add a shape version where there are 2 colors and two shapes you must chose from ~
+
 
 
 #### Week 7
 * [goals for the week]
+* make an easer level
+* make a harder level
+* ~ make the ? bigger ~
+* ~ make an obvious ? menu that explains the game ~
+* add a pause menu that takes you back to the main screen
+* add a bomb square
+* make it possible to turn sound off
 
 #### Week 8
 * [goals for the week, should be finishing all core gameplay]
