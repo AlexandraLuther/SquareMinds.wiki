@@ -89,23 +89,17 @@ _finishing a playable build_
 
 #### Week 7
 * [goals for the week]
-* make an easer level
-* make a harder level
 * ~ make the ? bigger ~
 * ~ make an obvious ? menu that explains the game ~
-* add a pause menu that takes you back to the main screen
+* ~ add a pause menu that takes you back to the main screen ~
 * add a bomb square
 * make it possible to turn sound off
+* make an easer level
+* make a harder level
 
 #### Week 8
-* [goals for the week, should be finishing all core gameplay]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+
 
 [Back to top ^](#)
