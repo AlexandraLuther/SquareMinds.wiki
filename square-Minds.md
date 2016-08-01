@@ -95,6 +95,7 @@ _finishing a playable build_
 * make it possible to turn sound off
 * make an easer level
 * make a harder level
+* congratulate people on a new high score
 
 #### Week 8
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
