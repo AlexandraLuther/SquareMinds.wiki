@@ -89,7 +89,6 @@ _finishing a playable build_
 
 #### Week 7
 * [goals for the week]
-* ~ make the ? bigger ~
 * ~ make an obvious ? menu that explains the game ~
 * ~ add a pause menu that takes you back to the main screen ~
 * add a bomb square
