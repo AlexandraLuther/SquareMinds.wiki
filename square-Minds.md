@@ -92,7 +92,9 @@ _finishing a playable build_
 * ~ make an obvious ? menu that explains the game ~
 * ~ add a pause menu that takes you back to the main screen ~
 * ~ make it possible to turn sound off ~
-* make it so the square go by randomly by one not five
+* ~ make it so the square go by randomly by one not five ~
+* ~ make an attractive main menu ~
+* adjust so the above works for the triangle levels too
 * make an easer level
 * make a harder level
 * congratulate people on a new high score
