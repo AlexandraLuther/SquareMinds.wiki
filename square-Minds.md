@@ -91,11 +91,12 @@ _finishing a playable build_
 * [goals for the week]
 * ~ make an obvious ? menu that explains the game ~
 * ~ add a pause menu that takes you back to the main screen ~
-* add a bomb square
-* make it possible to turn sound off
+* ~ make it possible to turn sound off ~
 * make an easer level
 * make a harder level
 * congratulate people on a new high score
+* fix so if a single one passes the x-axis a life is lost
+* add a bomb square
 
 #### Week 8
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
