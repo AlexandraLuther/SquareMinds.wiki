@@ -98,7 +98,7 @@ _finishing a playable build_
 * make an easer level
 * make a harder level
 * congratulate people on a new high score
-* fix so if a single one passes the x-axis a life is lost
+* ~ fix so if a single one passes the x-axis a life is lost ~
 * add a bomb square
 
 #### Week 8
