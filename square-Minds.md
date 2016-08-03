@@ -96,11 +96,11 @@ _finishing a playable build_
 * ~ make an attractive main menu ~
 * ~ adjust so the above works for the triangle levels too ~
 * ~ fix so if a single one passes the x-axis a life is lost ~
-* adjust for better spacing for triangle levels
-* make an easer level
-* make a harder level
-* congratulate people on a new high score
+* ~ make an easer level ~
+* ~ make a harder level ~
+* ~ congratulate people on a new high score ~
 * add a bomb square
+* adjust for better spacing for triangle levels
 
 #### Week 8
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
