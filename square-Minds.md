@@ -94,11 +94,12 @@ _finishing a playable build_
 * ~ make it possible to turn sound off ~
 * ~ make it so the square go by randomly by one not five ~
 * ~ make an attractive main menu ~
-* adjust so the above works for the triangle levels too
+* ~ adjust so the above works for the triangle levels too ~
+* ~ fix so if a single one passes the x-axis a life is lost ~
+* adjust for better spacing for triangle levels
 * make an easer level
 * make a harder level
 * congratulate people on a new high score
-* ~ fix so if a single one passes the x-axis a life is lost ~
 * add a bomb square
 
 #### Week 8
