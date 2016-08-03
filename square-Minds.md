@@ -99,6 +99,7 @@ _finishing a playable build_
 * ~ make an easer level ~
 * ~ make a harder level ~
 * ~ congratulate people on a new high score ~
+* adjust the colors
 * add a bomb square
 * adjust for better spacing for triangle levels
 
