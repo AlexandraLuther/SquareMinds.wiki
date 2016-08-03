@@ -100,11 +100,14 @@ _finishing a playable build_
 * ~ make a harder level ~
 * ~ congratulate people on a new high score ~
 * ~ make the buttons work well ~
-* adjust the colors
+* ~ adjust for better spacing for triangle level ~
+* ~ change timing for hard level ~
+* find six pastel colors
 * add a bomb square
-* adjust for better spacing for triangle levels
+* change timing for slow level
 
-#### Week 8
+
+#### Week 8 
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 
