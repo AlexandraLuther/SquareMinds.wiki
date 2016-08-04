@@ -104,7 +104,7 @@ _finishing a playable build_
 * ~ change timing for hard level ~
 * find six pastel colors
 * add a bomb square
-* change timing for slow level
+* ~ change timing for slow level ~
 
 
 #### Week 8 
