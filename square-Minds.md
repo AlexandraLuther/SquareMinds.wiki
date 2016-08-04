@@ -102,6 +102,8 @@ _finishing a playable build_
 * ~ make the buttons work well ~
 * ~ adjust for better spacing for triangle level ~
 * ~ change timing for hard level ~
+* ~ create a settings page ~
+* ~ create a visible list of all the high scores ~
 * find six pastel colors
 * add a bomb square
 * ~ change timing for slow level ~
