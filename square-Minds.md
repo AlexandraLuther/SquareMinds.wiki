@@ -104,7 +104,8 @@ _finishing a playable build_
 * ~ change timing for hard level ~
 * ~ create a settings page ~
 * ~ create a visible list of all the high scores ~
-* find six pastel colors
+* ~ fix the spacing ~
+* ~ find six pastel colors ~
 * add a bomb square
 * ~ change timing for slow level ~
 
