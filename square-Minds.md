@@ -104,12 +104,14 @@ _finishing a playable build_
 * ~ change timing for hard level ~
 * ~ create a settings page ~
 * ~ create a visible list of all the high scores ~
-* ~ fix the spacing ~
+* ~ fix the spacing for hard level ~
+* ~ change timing for slow level ~
 * ~ find six pastel colors ~
 * ~ you can see how far away you are from getting the next high score ~
 * ~ sparklits go off over the score when new high score is reached ~
-* add a bomb square
-* ~ change timing for slow level ~
+* add ads 
+* and payment to get rid of ads
+
 
 
 #### Week 8 
