@@ -107,6 +107,7 @@ _finishing a playable build_
 * ~ fix the spacing ~
 * ~ find six pastel colors ~
 * ~ you can see how far away you are from getting the next high score ~
+* ~ sparklits go off over the score when new high score is reached ~
 * add a bomb square
 * ~ change timing for slow level ~
 
